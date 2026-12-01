@@ -80,7 +80,7 @@
 
 @layer base {
   * { @apply border-border; }
-  html { font-size: 14px; }
+  html { font-size: 13px; }
   body {
     background: var(--viz-bg);
     color: var(--viz-text);
