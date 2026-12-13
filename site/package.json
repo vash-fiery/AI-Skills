@@ -11,7 +11,7 @@
     "build:pages": "rm -rf dist _site && parcel build index.html --dist-dir dist --no-source-maps && mkdir -p _site && html-inline dist/index.html > _site/index.html"
   },
   "dependencies": {
-    "@radix-ui/react-slot": "^1.5.0",
+    "@radix-ui/react-slot": "^1.5.3",
     "@radix-ui/react-tabs": "^1.2.4",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
